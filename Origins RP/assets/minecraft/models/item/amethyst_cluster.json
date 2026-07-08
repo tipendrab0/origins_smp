@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/amethyst_cluster"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 10005
+      },
+      "model": "origins:item/power_crystal"
+    }
+  ]
+}

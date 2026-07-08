@@ -1,0 +1,51 @@
+name: Origins
+version: '${version}'
+main: com.server.origins.Main
+api-version: '1.21'
+
+description: A modular Origins / Powers SMP plugin with abilities, energy systems, and custom items
+author: Origins SMP Team
+website: https://github.com/yourname/origins
+
+depend:
+  - PlaceholderAPI
+
+softdepend:
+  - WorldGuard
+
+commands:
+  origins:
+    description: Origins plugin command — menu, power management, and admin tools
+    usage: |
+      /<command> — show help
+      /<command> menu — open the origins menu
+      /<command> power info — show your power details
+      /<command> power list — list all powers
+      /<command> power set <player> <power> — set a player's power (admin)
+      /<command> reload — reload config (admin)
+    aliases: [origin, or]
+    permission: origins.command
+
+  origin:
+    description: Origin profile and admin management commands
+    usage: |
+      /<command> menu — open the origins menu
+      /<command> info — show your origin profile
+      /<command> list — list all available powers with abilities
+      /<command> set <player> <power> — force-assign a power (admin)
+      /<command> energy <player> <add|remove|set> <amount> — modify Soul Energy (admin)
+      /<command> shard <player> <amount> — give Awakening Shards (admin)
+      /<command> reset <player> — wipe origin data (admin)
+      /<command> reload — reload config from disk (admin)
+    aliases: [or]
+    permission: origins.command
+
+permissions:
+  origins.command:
+    description: Allows use of basic /origins and /origin commands (menu, info, list)
+    default: true
+  origins.admin:
+    description: Allows admin commands (power set, reload, energy, shard, reset)
+    default: op
+    children:
+      origins.command: true

@@ -1,0 +1,218 @@
+# ─────────────────────────────────────────────────
+# Origins SMP — Configuration
+# Reload with: /origins reload or /origin reload
+# ─────────────────────────────────────────────────
+
+settings:
+  # Enable verbose debug logging
+  debug: false
+
+  # Energy regeneration rate per second
+  energy-regen-rate: 2.0
+
+  # Strain decay rate per second (1.5 = full decay in ~67 seconds)
+  strain-decay-rate: 1.5
+
+  # Maximum energy a player can have
+  max-energy: 100.0
+
+  # Game tick interval in server ticks (20 ticks = 1 second)
+  # Increase to 40 to halve update frequency on low-RAM servers
+  tick-interval-ticks: 20
+
+messages:
+  no_permission: "<red>You do not have permission.</red>"
+  not_enough_energy: "<red>⚡ Not enough energy!</red>"
+  on_cooldown: "<red>⏳ Ability on cooldown!</red>"
+  no_power: "<red>You do not have an origin power!</red>"
+  power_unlocked: "<gold>✦ A new power stirs within you...</gold>"
+  power_rerolled: "<light_purple>⟳ Your power has been re-rolled!</light_purple>"
+
+# ─────────────────────────────────────────────────
+# Ability Configuration
+# ─────────────────────────────────────────────────
+# Each power lists its abilities with configurable:
+#   cooldown:     seconds (integer or decimal)
+#   energy-cost:  energy points consumed per use
+#   damage:       base damage dealt (0 for utility/movement)
+#
+# Missing values fall back to the ability's built-in defaults.
+# After editing, run: /origin reload
+# ─────────────────────────────────────────────────
+
+powers:
+  lightning:
+    abilities:
+      LightningStrikeAbility:
+        cooldown: 5.0
+        energy-cost: 25
+        damage: 8.0
+      DashAbility:
+        cooldown: 3.0
+        energy-cost: 20
+        damage: 0
+
+  vanguard:
+    abilities:
+      DetroitSmashAbility:
+        cooldown: 6.0
+        energy-cost: 20
+        damage: 4.0
+      MeteorLeapAbility:
+        cooldown: 4.0
+        energy-cost: 15
+        damage: 0
+
+  blueflame:
+    abilities:
+      IncinerateAbility:
+        cooldown: 5.0
+        energy-cost: 15
+        damage: 4.0
+      PropulsionAbility:
+        cooldown: 3.0
+        energy-cost: 15
+        damage: 0
+
+  stormforged:
+    abilities:
+      ThorLightningStrikeAbility:
+        cooldown: 6.0
+        energy-cost: 30
+        damage: 10.0
+      MjolnirDashAbility:
+        cooldown: 4.0
+        energy-cost: 20
+        damage: 0
+
+  thermal:
+    abilities:
+      GlacierAbility:
+        cooldown: 6.0
+        energy-cost: 15
+        damage: 0
+      FlashfireAbility:
+        cooldown: 5.0
+        energy-cost: 25
+        damage: 5.0
+
+  shadowtongue:
+    abilities:
+      IllusionCloakAbility:
+        cooldown: 12.0
+        energy-cost: 30
+        damage: 0
+      MindTrickAbility:
+        cooldown: 5.0
+        energy-cost: 20
+        damage: 0
+
+  hades:
+    abilities:
+      SoulHarvestAbility:
+        cooldown: 10.0
+        energy-cost: 40
+        damage: 0
+      ShadowRealmAbility:
+        cooldown: 8.0
+        energy-cost: 25
+        damage: 0
+
+  voidwalker:
+    abilities:
+      ShadowMeldAbility:
+        cooldown: 8.0
+        energy-cost: 20
+        damage: 0
+      BlinkAbility:
+        cooldown: 3.0
+        energy-cost: 15
+        damage: 0
+
+  zeus:
+    abilities:
+      ChainLightningAbility:
+        cooldown: 10.0
+        energy-cost: 30
+        damage: 8.0
+      WrathOfOlympusAbility:
+        cooldown: 12.0
+        energy-cost: 40
+        damage: 15.0
+
+  poseidon:
+    abilities:
+      RiptideDashAbility:
+        cooldown: 6.0
+        energy-cost: 20
+        damage: 0
+      GeyserAbility:
+        cooldown: 7.0
+        energy-cost: 25
+        damage: 2.0
+
+  chronos:
+    abilities:
+      TemporalStasisAbility:
+        cooldown: 20.0
+        energy-cost: 40
+        damage: 0
+      TimeRewindAbility:
+        cooldown: 15.0
+        energy-cost: 30
+        damage: 0
+
+  decay:
+    abilities:
+      CrumbleAbility:
+        cooldown: 6.0
+        energy-cost: 20
+        damage: 0
+      AshWaveAbility:
+        cooldown: 10.0
+        energy-cost: 30
+        damage: 8.0
+
+  gambler:
+    abilities:
+      RollTheDiceAbility:
+        cooldown: 10.0
+        energy-cost: 15
+        damage: 0
+      JackpotAbility:
+        cooldown: 8.0
+        energy-cost: 20
+        damage: 0
+
+  ares:
+    abilities:
+      SpartanRageAbility:
+        cooldown: 8.0
+        energy-cost: 20
+        damage: 0
+      ArenaAbility:
+        cooldown: 30.0
+        energy-cost: 40
+        damage: 0
+
+  apollo:
+    abilities:
+      SolarFlareAbility:
+        cooldown: 10.0
+        energy-cost: 20
+        damage: 0
+      PiercingLightAbility:
+        cooldown: 5.0
+        energy-cost: 15
+        damage: 8.0
+
+  telekinesis:
+    abilities:
+      GravityChokeAbility:
+        cooldown: 8.0
+        energy-cost: 20
+        damage: 2.0
+      MeteorStrikeAbility:
+        cooldown: 8.0
+        energy-cost: 25
+        damage: 0

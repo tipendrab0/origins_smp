@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/chain"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 10004
+      },
+      "model": "origins:item/nullification_shackles"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+-d
+/tmp/origins-build/classes
+-cp
+/dev/null
+@/tmp/origins-sources.txt
